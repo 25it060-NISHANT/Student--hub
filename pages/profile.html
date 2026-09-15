@@ -1,0 +1,381 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Hub | Profile</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Student Hub
+        </div>
+
+        <div class="nav-links">
+            <a href="indax.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="events.html">Events</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Profile Section -->
+    <main class="container">
+
+        <h1 class="page-title">
+            My Profile 👤
+        </h1>
+
+
+        <!-- Profile Card -->
+        <div class="card" style="max-width: 800px; margin: auto;">
+
+            <div style="text-align: center;">
+
+                <div style="
+                    width: 110px;
+                    height: 110px;
+                    margin: auto;
+                    border-radius: 50%;
+                    background: #dbeafe;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 55px;
+                ">
+                    👨‍🎓
+                </div>
+
+                <h2 style="margin-top: 15px;">
+                    Student Name
+                </h2>
+
+                <p style="color: #666;">
+                    Student ID: STU2026001
+                </p>
+
+            </div>
+
+
+            <hr style="margin: 30px 0; border: none; border-top: 1px solid #ddd;">
+
+
+            <!-- Personal Information -->
+            <h2 style="color: #1e3a8a; margin-bottom: 20px;">
+                Personal Information
+            </h2>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>Full Name</h3>
+
+                    <p>
+                        Student Name
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Email</h3>
+
+                    <p>
+                        student@example.com
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Phone</h3>
+
+                    <p>
+                        +91 98765 43210
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>City</h3>
+
+                    <p>
+                        Ahmedabad
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Academic Information -->
+            <h2 style="
+                color: #1e3a8a;
+                margin-top: 35px;
+                margin-bottom: 20px;
+            ">
+                Academic Information
+            </h2>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>Course</h3>
+
+                    <p>
+                        Bachelor of Computer Applications
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Semester</h3>
+
+                    <p>
+                        Semester 3
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Department</h3>
+
+                    <p>
+                        Computer Applications
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Student ID</h3>
+
+                    <p>
+                        STU2026001
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Edit Profile Button -->
+            <div style="
+                text-align: center;
+                margin-top: 35px;
+            ">
+
+                <a href="#edit-profile" class="btn">
+                    Edit Profile
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Edit Profile -->
+        <div
+            id="edit-profile"
+            class="form-box"
+        >
+
+            <h2>
+                Edit Profile ✏️
+            </h2>
+
+
+            <form>
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        value="Student Name"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        value="student@example.com"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        value="+91 98765 43210"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="city">
+                        City
+                    </label>
+
+                    <input
+                        type="text"
+                        id="city"
+                        name="city"
+                        value="Ahmedabad"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="course">
+                        Course
+                    </label>
+
+                    <select id="course" name="course">
+
+                        <option value="bca">
+                            BCA
+                        </option>
+
+                        <option value="bsc">
+                            B.Sc
+                        </option>
+
+                        <option value="bcom">
+                            B.Com
+                        </option>
+
+                        <option value="bba">
+                            BBA
+                        </option>
+
+                        <option value="ba">
+                            B.A
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="semester">
+                        Semester
+                    </label>
+
+                    <select id="semester" name="semester">
+
+                        <option value="1">
+                            Semester 1
+                        </option>
+
+                        <option value="2">
+                            Semester 2
+                        </option>
+
+                        <option value="3" selected>
+                            Semester 3
+                        </option>
+
+                        <option value="4">
+                            Semester 4
+                        </option>
+
+                        <option value="5">
+                            Semester 5
+                        </option>
+
+                        <option value="6">
+                            Semester 6
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn"
+                    style="width: 100%;"
+                >
+                    Save Changes
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Student Hub. All Rights Reserved.
+        </p>
+
+        <br>
+
+        <p>
+            Learn • Connect • Grow
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+```
